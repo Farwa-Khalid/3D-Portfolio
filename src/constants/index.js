@@ -257,7 +257,7 @@ const socialImgs = [
   },
   {
     name: "linkedin",
-    url: "https://www.linkedin.com/in/farwa-khalid-3578b8378/",
+    url: "www.linkedin.com/in/farwakhalid-dev",
     imgPath: "/images/linkedin.png",
   },
 ];
